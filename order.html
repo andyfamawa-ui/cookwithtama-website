@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Place an Order | CookwithTama</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <a href="index.html" class="logo">
+      <span class="brand-mark"><img src="TAMA LOGO.PNG" alt="CookwithTama logo"></span>
+    </a>
+    <a href="index.html" class="button">Back to home</a>
+  </header>
+
+  <main class="order-page">
+    <section class="order-intro">
+      <p class="eyebrow">A taste of home</p>
+      <h1>Place your <em>order.</em></h1>
+      <p>Tell us what you're craving, and we'll be in touch!</p>
+    </section>
+
+<form id="order-form" class="order-form">
+  <label for="name">Your name *</label>
+  <input type="text" id="name" name="name" required>
+
+  <label for="email">Email address *</label>
+  <input type="email" id="email" name="email" required>
+
+  <label for="phone">Phone number</label>
+  <input type="tel" id="phone" name="phone">
+
+  <label for="date">Requested date</label>
+  <input type="date" id="date" name="date">
+
+  <label for="order-type">What are you ordering for?</label>
+  <select id="order-type" name="orderType">
+    <option value="">Select one</option>
+    <option value="Family meal">Family meal</option>
+    <option value="Birthday">Birthday</option>
+    <option value="Wedding">Wedding</option>
+    <option value="Baptism">Baptism</option>
+    <option value="Other event">Other event</option>
+  </select>
+
+  <label>Choose your dishes</label>
+  <div class="dish-options">
+    <label><input type="checkbox" name="dishes" value="Roasted Goat Meat"> Roasted Goat Meat</label>
+    <label><input type="checkbox" name="dishes" value="Ndolé"> Ndolé</label>
+    <label><input type="checkbox" name="dishes" value="Eru"> Eru</label>
+    <label><input type="checkbox" name="dishes" value="Egusi pudding"> Egusi pudding</label>
+    <label><input type="checkbox" name="dishes" value="Grilled Fish"> Grilled Fish</label>
+    <label><input type="checkbox" name="dishes" value="Tomato Stew"> Tomato Stew</label>
+    <label><input type="checkbox" name="dishes" value="Sautéed Spinach"> Sautéed Spinach</label>
+    <label><input type="checkbox" name="dishes" value="Kondré"> Kondré</label>
+    <label><input type="checkbox" name="dishes" value="Poulet DG"> Poulet DG</label>
+    <label><input type="checkbox" name="dishes" value="Achu"> Achu</label>
+    <label><input type="checkbox" name="dishes" value="Beignets Sucre"> Beignets Sucre</label>
+    <label><input type="checkbox" name="dishes" value="Other"> Other</label>
+  </div>
+
+  <label for="other">Other</label>
+  <input type="text" id="other" name="other" placeholder="Please write down the dish that was not listed">
+
+  <label for="details">Additional details</label>
+  <textarea id="details" name="details" rows="5" placeholder="Tell us about your order..."></textarea>
+
+  <h4>Final prices are negotiated within the responding email</h4>
+
+  <button type="submit" class="button button-dark">
+    Submit order <span>→</span>
+  </button>
+</form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
